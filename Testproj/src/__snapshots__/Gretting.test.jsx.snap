@@ -1,0 +1,29 @@
+// Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
+
+exports[`Gretting component > matches snapshot 1`] = `
+<div>
+  <div>
+    <h1>
+      Hello
+      , 
+      Dave
+    </h1>
+    <p
+      data-testid="love"
+    >
+      Welcome to our application
+    </p>
+    <input
+      placeholder="Enter your name"
+      type="text"
+      value=""
+    />
+    <p>
+      I am a 
+    </p>
+    <button>
+      Test Me
+    </button>
+  </div>
+</div>
+`;
